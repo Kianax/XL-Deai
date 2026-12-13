@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local backups
+*.bak
+*.bak.json
+*.orig
+*.rej
+
+# Generated review artifacts
+scan*.json
+final*.json
+decisions*.json
+compare*.json
+invariants*.json
+revised_scan*.json
+genre.json
+genre_prompt.md
+review_prompt*.md
+rewrite_prompt*.md
+verify_prompt*.md
+
+# Distribution packages
+dist/
+*.zip
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
