@@ -1,8 +1,8 @@
 # XL-Deai
 
-XL-Deai 检查中文文章和小说的 AI 味，并给出可核查的修改位置。Python 负责统计句长、词频等可量化的AI特征，模型负责判断语义、人物声线和信息功能。
+XL-Deai 检查中文文章和小说的 AI 味，并给出可核查的修改位置。Python 负责统计句长、标点、词频和复读，模型负责判断语义、人物声线和信息功能。
 
-项目仓库位于 <https://github.com/Kianax/XL-Deai。>
+项目仓库位于 [GitHub](https://github.com/Kianax/XL-Deai)。
 
 结果是一份证据清单，不是作者身份判定。工具不保证文本通过任何 AI 检测器。
 
